@@ -1,0 +1,4 @@
+name: NyrisInventory
+version: '${project.version}'
+main: com.github.idimabr.NyrisInventory
+api-version: '1.21'
